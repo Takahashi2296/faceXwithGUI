@@ -1,0 +1,8 @@
+# Python 3.11 recommended
+opencv-contrib-python==4.10.0.84
+numpy==2.4.6
+Pillow==12.2.0
+mss==10.1.0
+dxcam==0.0.5
+comtypes==1.4.16
+sounddevice==0.5.1
